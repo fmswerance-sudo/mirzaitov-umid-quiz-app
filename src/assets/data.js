@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "Oʻzbekistonning poytaxti qaysi shahar?",
+    option1: "Samarqand",
+    option2: "Toshkent",
+    option3: "Buxoro",
+    option4: "Fargʻona",
+    ans: 2,
+  },
+  {
+    question: "Oʻzbekiston qachon mustaqillikka erishgan?",
+    option1: "1989-yil 1-may",
+    option2: "1992-yil 31-mart",
+    option3: "1995-yil 12-dekabr",
+    option4: "1991-yil 31-avgust",
+    ans: 4,
+  },
+  {
+    question: "Oʻzbekistonning eng katta koʻli qaysi?",
+    option1: "Aydar-Arnasoy ko‘l tizimi",
+    option2: "Charvak koʻli",
+    option3: "Sariqamish ko‘li",
+    option4: "Arnasoy ko‘li",
+    ans: 1,
+  },
+  {
+    question: "Samarqand shahrida joylashgan mashhur tarixiy obida qaysi?",
+    option1: "Minorai Kalon",
+    option2: "Ichan qal’a",
+    option3: "Registon majmuasi",
+    option4: "Ko‘k gumbaz",
+    ans: 3,
+  },
+  {
+    question: "Oʻzbekiston nechta viloyatdan iborat?",
+    option1: "10",
+    option2: "12",
+    option3: "14",
+    option4: "13",
+    ans: 2,
+  },
+];
